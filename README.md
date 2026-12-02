@@ -99,10 +99,10 @@ Idea in three beats: still like a souvenir → the snow rises and swirls by itse
 
 Chosen for low artifact risk: video models usually break when the face grows or turns, when a rigid object moves (the glass starts to "melt"), or when something new enters the frame (a hand). Here the motion is in the snow, the lights and the eyes; the globe is never shaken by a hand.
 
-- **MAGI-2** — prompt with timecodes for the three beats. The person barely moves.
+- **MAGI-2** — prompt with timecodes for the three beats. The person moves only a little: takes a breath and lifts the head.
 - **FLUX 3 Video** — the prompt was rewritten for this model: one continuous shot with no cuts, one paragraph instead of timecodes, one clear action (the person catches a snowflake on the palm), and sound described in the prompt.
 
-What I noticed: in both clips the snow level inside the globe changes during the swirl, and in FLUX 3 the rising snow briefly hides most of the body. The two clips used different prompts, so this compares "model + prompt", not the models alone. Video was tested on one input only.
+What I noticed: in both clips the snow level inside the globe changes during the swirl. In MAGI-2 the snow rises to about knee height. In FLUX 3 the snow rises much higher and briefly hides most of the body, but it goes up and settles quickly, so it reads as part of the effect. Both clips work as a concept. The two clips used different prompts, so this compares "model + prompt", not the models alone. Video was tested on one input only.
 
 ---
 
