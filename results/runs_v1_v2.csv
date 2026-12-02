@@ -1,0 +1,64 @@
+version,id,source_model,difficulty,skin_tone,result,failure_type,note,effect_model,credits
+v1,1,Seedream 5.5,easy,medium,pass,,,Nano Banana Pro 2K,2
+v1,2,Flux 3,easy,dark,pass,,,Nano Banana Pro 2K,2
+v1,3,GPT Image 2.6,easy,medium,pass,,,Nano Banana Pro 2K,2
+v1,4,Soul 2.0,easy,medium,pass,,,Nano Banana Pro 2K,2
+v1,5,Seedream 5.5,easy,medium,pass,,,Nano Banana Pro 2K,2
+v1,6,Flux 3,easy,dark,pass,,,Nano Banana Pro 2K,2
+v1,7,GPT Image 2.6,easy,light,pass,,,Nano Banana Pro 2K,2
+v1,8,Soul 2.0,easy,light,pass,,,Nano Banana Pro 2K,2
+v1,9,Seedream 5.5,easy,medium,pass,,,Nano Banana Pro 2K,2
+v1,10,Flux 3,easy,medium,pass,,,Nano Banana Pro 2K,2
+v1,11,GPT Image 2.6,easy,dark,pass,,,Nano Banana Pro 2K,2
+v1,12,Soul 2.0,easy,dark,pass,,,Nano Banana Pro 2K,2
+v1,13,Seedream 5.5,medium,medium,pass,,,Nano Banana Pro 2K,2
+v1,14,Flux 3,medium,light,pass,,,Nano Banana Pro 2K,2
+v1,15,GPT Image 2.6,medium,medium,pass,,,Nano Banana Pro 2K,2
+v1,16,Soul 2.0,medium,dark,fail,proportions,"Legs slightly short, so the upper body looks too big",Nano Banana Pro 2K,2
+v1,17,Seedream 5.5,medium,light,fail,eyes,Right eye looks to the side while the left eye looks straight,Nano Banana Pro 2K,2
+v1,18,Flux 3,medium,medium,fail,scale / placement,Standing waist-deep in the snow,Nano Banana Pro 2K,2
+v1,19,GPT Image 2.6,medium,dark,fail,invented details,Vitiligo added to arms and legs (not visible in the input); no trousers,Nano Banana Pro 2K,2
+v1,20,Soul 2.0,medium,dark,fail,invented details,Tattoos added to the arms (not visible in the input); a strand of blond hair on the face,Nano Banana Pro 2K,2
+v1,21,Seedream 5.5,medium,medium,pass,,,Nano Banana Pro 2K,2
+v1,22,Flux 3,medium,medium,pass,,,Nano Banana Pro 2K,2
+v1,23,GPT Image 2.6,medium,dark,pass,,,Nano Banana Pro 2K,2
+v1,24,Soul 2.0,medium,medium,pass,,"Pass, but added a smile",Nano Banana Pro 2K,2
+v1,25,Seedream 5.5,medium,light,pass,,"Pass, but eyes became brown instead of grey-blue",Nano Banana Pro 2K,2
+v1,26,Flux 3,medium,dark,pass,,,Nano Banana Pro 2K,2
+v1,27,GPT Image 2.6,medium,medium,fail,proportions,Short legs,Nano Banana Pro 2K,2
+v1,28,Soul 2.0,medium,medium,fail,scale / placement,Figure is only ~50% of the globe height (target was 2/3),Nano Banana Pro 2K,2
+v1,29,Seedream 5.5,medium,dark,pass,,Pass; even reproduced the T-shirt print correctly,Nano Banana Pro 2K,2
+v1,30,Flux 3,medium,medium,fail,scale / placement,Figure is only ~55% of the globe height,Nano Banana Pro 2K,2
+v1,31,GPT Image 2.6,medium,light,fail,proportions,Short legs,Nano Banana Pro 2K,2
+v1,32,Soul 2.0,medium,light,fail,head angle / expression,Kept the turned head from the input and added an odd smile,Nano Banana Pro 2K,2
+v1,33,Seedream 5.5,hard,light,pass,,,Nano Banana Pro 2K,2
+v1,34,Flux 3,hard,medium,pass,,,Nano Banana Pro 2K,2
+v1,35,GPT Image 2.6,hard,dark,pass,,,Nano Banana Pro 2K,2
+v1,36,Soul 2.0,hard,medium,pass,,,Nano Banana Pro 2K,2
+v1,37,Seedream 5.5,hard,dark,pass,,,Nano Banana Pro 2K,2
+v1,38,Flux 3,hard,medium,pass,,,Nano Banana Pro 2K,2
+v1,39,GPT Image 2.6,hard,medium,pass,,,Nano Banana Pro 2K,2
+v1,40,Soul 2.0,hard,light,pass,,,Nano Banana Pro 2K,2
+v1,41,Seedream 5.5,hard,medium,pass,,,Nano Banana Pro 2K,2
+v1,42,Flux 3,hard,dark,pass,,,Nano Banana Pro 2K,2
+v1,43,GPT Image 2.6,hard,light,pass,,,Nano Banana Pro 2K,2
+v1,44,Soul 2.0,hard,medium,pass,,,Nano Banana Pro 2K,2
+v1,45,Seedream 5.5,hard,dark,pass,,,Nano Banana Pro 2K,2
+v1,46,Flux 3,hard,light,pass,,,Nano Banana Pro 2K,2
+v1,47,GPT Image 2.6,hard,medium,pass,,,Nano Banana Pro 2K,2
+v1,48,Soul 2.0,hard,medium,fail,proportions,"Legs too short, head too large",Nano Banana Pro 2K,2
+v1,49,Seedream 5.5,hard,dark,pass,,,Nano Banana Pro 2K,2
+v1,50,Flux 3,hard,light,pass,,,Nano Banana Pro 2K,2
+v1,51,GPT Image 2.6,hard,dark,pass,,,Nano Banana Pro 2K,2
+v1,52,Soul 2.0,hard,light,pass,,,Nano Banana Pro 2K,2
+v2,16,Soul 2.0,medium,dark,pass,,Re-run of a v1 failure,Nano Banana Pro 2K,2
+v2,17,Seedream 5.5,medium,light,pass,,Re-run of a v1 failure,Nano Banana Pro 2K,2
+v2,18,Flux 3,medium,medium,pass,,Re-run of a v1 failure,Nano Banana Pro 2K,2
+v2,19,GPT Image 2.6,medium,dark,pass,,Re-run of a v1 failure,Nano Banana Pro 2K,2
+v2,20,Soul 2.0,medium,dark,pass,,Re-run of a v1 failure,Nano Banana Pro 2K,2
+v2,27,GPT Image 2.6,medium,medium,pass,,Re-run of a v1 failure,Nano Banana Pro 2K,2
+v2,28,Soul 2.0,medium,medium,pass,,Re-run of a v1 failure,Nano Banana Pro 2K,2
+v2,30,Flux 3,medium,medium,pass,,Re-run of a v1 failure,Nano Banana Pro 2K,2
+v2,31,GPT Image 2.6,medium,light,pass,,Re-run of a v1 failure,Nano Banana Pro 2K,2
+v2,32,Soul 2.0,medium,light,pass,,Re-run of a v1 failure,Nano Banana Pro 2K,2
+v2,48,Soul 2.0,hard,medium,pass,,Re-run of a v1 failure,Nano Banana Pro 2K,2
