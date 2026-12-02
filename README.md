@@ -84,12 +84,12 @@ Per-run log with notes: [results/runs_v1_v2.csv](results/runs_v1_v2.csv)
 | "Do not add a smile", eye color added to identity, "open eyes look in the same direction" | added smile, squint |
 | Profile → three-quarter view; frontal and three-quarter keep their angle | turned head |
 
-Examples (input → v1 → v2):
+Examples (input → v1 → v2). In #48 the proportions were fixed, but neither version kept the wink and tongue from the photo: at this scale the expression is still a weak spot.
 
-![Case 16](assets/case_16.jpg)
-![Case 19](assets/case_19.jpg)
-![Case 28](assets/case_28.jpg)
-![Case 32](assets/case_32.jpg)
+![Case 16: short legs and big head fixed](assets/case_16.jpg)
+![Case 18: waist-deep in snow fixed](assets/case_18.jpg)
+![Case 28: figure too small fixed](assets/case_28.jpg)
+![Case 48: proportions fixed](assets/case_48.jpg)
 
 ---
 
