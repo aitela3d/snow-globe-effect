@@ -123,3 +123,7 @@ What I noticed: in both clips the snow level inside the globe changes during the
 ## Tools
 
 Higgsfield (Nano Banana Pro, MAGI-2), Black Forest Labs (FLUX 3 Video), Apple Numbers for the run log. I used Claude to help plan the eval and review prompts; all generations and pass/fail labels are mine.
+
+## License
+
+[MIT](LICENSE) for the prompts, the test data and the texts. The models that made the pictures and videos have their own terms.
