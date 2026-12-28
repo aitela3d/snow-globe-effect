@@ -7,7 +7,7 @@ Model and settings are the same as v1. Each change targets one failure type foun
 | "tiny" → "small … with realistic adult proportions" | "tiny" pushed the model toward a toy figure and a small scale |
 | Proportions as numbers: head ≈ 1/7 of height, legs ≈ 1/2; "do not enlarge the head even if the photo shows only the face" | short legs, big head |
 | Scale by visual anchors instead of a percentage: "as tall as fits, top of the head about half a head below the top of the glass, legs fully above the snow" | figure too small, waist-deep in snow |
-| Skin marks (tattoos, vitiligo, piercings) only where visible in the photo; hidden parts covered by clothing (long trousers or skirt, closed shoes) | invented tattoos / vitiligo, no trousers |
+| Skin marks (tattoos, vitiligo, piercings) only where visible in the photo; hidden parts covered by clothing (long trousers or skirt, closed shoes) | invented tattoos / vitiligo, no trousers. Fixed the trousers only: #19 and #20 still get invented marks |
 | "Do not add a smile", eye color in the identity list, "open eyes look in the same direction" | added smile, changed eye color, squint |
 | Frontal and three-quarter faces keep their angle; profile → three-quarter view | profile kept, face turned away |
 | Duplicate step 6 removed | — |
